@@ -128,14 +128,15 @@ APIs for generating vector embeddings from text, used in search, RAG, and simila
 
 Tools for managing, routing, and optimizing LLM API calls across multiple providers.
 
-- [LiteLLM](https://github.com/BerriAI/litellm) - Open-source proxy supporting 100+ LLMs with a unified OpenAI-compatible API. Load balancing, fallbacks, spend tracking, and rate limiting.
-- [Portkey](https://portkey.ai/) - AI gateway with semantic caching, automatic retries, load balancing, and observability. Supports 200+ models. SOC2 compliant.
 - [Helicone](https://www.helicone.ai/) - Open-source LLM observability platform. Request logging, caching, rate limiting, and cost tracking with one-line integration.
-- [Martian](https://withmartian.com/) - Intelligent model router that automatically selects the best LLM for each request based on cost, quality, and latency requirements.
-- [OpenRouter](https://openrouter.ai/) - Unified API for 100+ models. Single API key, automatic failover, and competitive pricing across providers.
-- [Unify AI](https://unify.ai/) - LLM routing platform that benchmarks and routes requests to the optimal provider based on quality, cost, and speed.
-- [Not Diamond](https://www.notdiamond.ai/) - AI model router that learns which model performs best for your specific use cases. Automatic quality-based routing.
 - [Keywords AI](https://keywordsai.co/) - LLM monitoring and gateway with analytics, prompt management, and A/B testing. Unified API for all major providers.
+- [Kunavo](https://kunavo.com/) - Independent OpenAI-compatible gateway with prepaid usage, grouped API keys, and per-key usage reporting.
+- [LiteLLM](https://github.com/BerriAI/litellm) - Open-source proxy supporting 100+ LLMs with a unified OpenAI-compatible API. Load balancing, fallbacks, spend tracking, and rate limiting.
+- [Martian](https://withmartian.com/) - Intelligent model router that automatically selects the best LLM for each request based on cost, quality, and latency requirements.
+- [Not Diamond](https://www.notdiamond.ai/) - AI model router that learns which model performs best for your specific use cases. Automatic quality-based routing.
+- [OpenRouter](https://openrouter.ai/) - Unified API for 100+ models. Single API key, automatic failover, and competitive pricing across providers.
+- [Portkey](https://portkey.ai/) - AI gateway with semantic caching, automatic retries, load balancing, and observability. Supports 200+ models. SOC2 compliant.
+- [Unify AI](https://unify.ai/) - LLM routing platform that benchmarks and routes requests to the optimal provider based on quality, cost, and speed.
 
 ## LLM SDKs & Libraries
 
