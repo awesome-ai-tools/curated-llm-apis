@@ -84,6 +84,7 @@ Platforms that host and serve open-source and open-weight models via API.
 - [Lepton AI](https://www.lepton.ai/) - Developer-friendly platform for running open-source AI models. Simple API with auto-scaling and built-in monitoring.
 - [Hyperbolic](https://hyperbolic.xyz/) - Decentralized AI inference platform. Competitive pricing for open-source model hosting with global GPU network.
 - [OpenRouter](https://openrouter.ai/) - Unified API gateway routing to 100+ models from multiple providers. Automatic fallback and load balancing. Single API key for all providers.
+- [GrexLabs](https://grexlabs.in/) - OpenAI-compatible gateway for 304 models from 25 labs through one endpoint; 21 keyless free models (no signup, no card) plus pay-as-you-go flagships.
 - [Novita AI](https://novita.ai/) - Affordable GPU cloud for open-source model inference. Image generation, LLM hosting, and fine-tuning services.
 - [OctoAI](https://octo.ai/) - Efficient AI inference platform with optimized serving for popular open models. Self-serve fine-tuning and customization.
 
