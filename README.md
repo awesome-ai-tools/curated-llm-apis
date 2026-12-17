@@ -128,6 +128,7 @@ APIs for generating vector embeddings from text, used in search, RAG, and simila
 
 Tools for managing, routing, and optimizing LLM API calls across multiple providers.
 
+- [AI Code With](https://aicodewith.ai/en) - Hosted, unified pay-as-you-go API for coding agents such as Claude Code, Codex, OpenCode and Cursor, with one API key and documented base URLs for OpenAI-compatible, Anthropic and Gemini clients. Prepaid usage-based credits stay valid for one year from purchase.
 - [LiteLLM](https://github.com/BerriAI/litellm) - Open-source proxy supporting 100+ LLMs with a unified OpenAI-compatible API. Load balancing, fallbacks, spend tracking, and rate limiting.
 - [Portkey](https://portkey.ai/) - AI gateway with semantic caching, automatic retries, load balancing, and observability. Supports 200+ models. SOC2 compliant.
 - [Helicone](https://www.helicone.ai/) - Open-source LLM observability platform. Request logging, caching, rate limiting, and cost tracking with one-line integration.
