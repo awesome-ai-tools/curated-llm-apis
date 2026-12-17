@@ -132,6 +132,7 @@ Tools for managing, routing, and optimizing LLM API calls across multiple provid
 - [Portkey](https://portkey.ai/) - AI gateway with semantic caching, automatic retries, load balancing, and observability. Supports 200+ models. SOC2 compliant.
 - [Helicone](https://www.helicone.ai/) - Open-source LLM observability platform. Request logging, caching, rate limiting, and cost tracking with one-line integration.
 - [Martian](https://withmartian.com/) - Intelligent model router that automatically selects the best LLM for each request based on cost, quality, and latency requirements.
+- [MixAI](https://imixai.xyz/) - Hosted API gateway with OpenAI-compatible chat and support for Anthropic Messages and Gemini requests on selected models.
 - [OpenRouter](https://openrouter.ai/) - Unified API for 100+ models. Single API key, automatic failover, and competitive pricing across providers.
 - [Unify AI](https://unify.ai/) - LLM routing platform that benchmarks and routes requests to the optimal provider based on quality, cost, and speed.
 - [Not Diamond](https://www.notdiamond.ai/) - AI model router that learns which model performs best for your specific use cases. Automatic quality-based routing.
