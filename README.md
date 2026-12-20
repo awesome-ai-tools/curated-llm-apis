@@ -133,6 +133,7 @@ Tools for managing, routing, and optimizing LLM API calls across multiple provid
 - [Helicone](https://www.helicone.ai/) - Open-source LLM observability platform. Request logging, caching, rate limiting, and cost tracking with one-line integration.
 - [Martian](https://withmartian.com/) - Intelligent model router that automatically selects the best LLM for each request based on cost, quality, and latency requirements.
 - [OpenRouter](https://openrouter.ai/) - Unified API for 100+ models. Single API key, automatic failover, and competitive pricing across providers.
+- [SealedIn](https://sealedin.ai) - Privacy-focused AI router with no registration, uncensored models and abliterated routes; prepaid inference and free MCP discovery. [Per-model token pricing](https://sealedin.ai/models), checked December 20, 2026.
 - [Unify AI](https://unify.ai/) - LLM routing platform that benchmarks and routes requests to the optimal provider based on quality, cost, and speed.
 - [Not Diamond](https://www.notdiamond.ai/) - AI model router that learns which model performs best for your specific use cases. Automatic quality-based routing.
 - [Keywords AI](https://keywordsai.co/) - LLM monitoring and gateway with analytics, prompt management, and A/B testing. Unified API for all major providers.
