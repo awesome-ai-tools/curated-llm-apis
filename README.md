@@ -128,6 +128,7 @@ APIs for generating vector embeddings from text, used in search, RAG, and simila
 
 Tools for managing, routing, and optimizing LLM API calls across multiple providers.
 
+- [Ace Data Cloud](https://platform.acedata.cloud/) - Hosted OpenAI-compatible chat API across multiple model providers. Chat is billed by token, with model-specific rates in the [catalog](https://platform.acedata.cloud/models) and credit conversion described in the [pricing docs](https://docs.acedata.cloud/en/pricing/overview).
 - [LiteLLM](https://github.com/BerriAI/litellm) - Open-source proxy supporting 100+ LLMs with a unified OpenAI-compatible API. Load balancing, fallbacks, spend tracking, and rate limiting.
 - [Portkey](https://portkey.ai/) - AI gateway with semantic caching, automatic retries, load balancing, and observability. Supports 200+ models. SOC2 compliant.
 - [Helicone](https://www.helicone.ai/) - Open-source LLM observability platform. Request logging, caching, rate limiting, and cost tracking with one-line integration.
