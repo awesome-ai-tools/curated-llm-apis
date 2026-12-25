@@ -66,7 +66,8 @@ Full-service LLM API providers with proprietary frontier models.
 - [xAI (Grok)](https://docs.x.ai/) - Elon Musk's AI company. Grok-3 models with real-time X (Twitter) data access. Grok 3 Mini ($0.30/$0.50 per 1M tokens). Up to 131K context window.
 - [DeepSeek](https://platform.deepseek.com/) - Chinese AI lab offering highly cost-effective models. DeepSeek V3 ($0.27/$1.10 per 1M tokens). Automatic context caching reduces costs by up to 90%. Open-weight.
 - [Meta Llama (via API partners)](https://llama.meta.com/) - Meta's open-source Llama 3.1 models (8B, 70B, 405B parameters) available through various hosting providers. Free weights with commercial license.
-- [Reka AI](https://www.reka.ai/) - Multimodal models with vision, audio, and text understanding. Reka Core, Flash, and Edge models for various deployment sizes.
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat, no sign-up; API with tools and reasoning. Free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, trained by Seb AI Inc.-
+-  [Reka AI](https://www.reka.ai/) - Multimodal models with vision, audio, and text understanding. Reka Core, Flash, and Edge models for various deployment sizes.
 
 ## Open Source Model Hosting
 
