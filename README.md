@@ -74,6 +74,7 @@ Platforms that host and serve open-source and open-weight models via API.
 
 - [Together AI](https://www.together.ai/) - Host for 100+ open-source models including Llama 3.1, Mixtral, and Qwen. Inference, fine-tuning, and custom model deployment. Llama 3.1 70B from $0.88/1M tokens.
 - [Fireworks AI](https://fireworks.ai/) - High-performance inference for open models. Llama 3.1 70B at $0.90/1M tokens. On-demand and serverless deployment options. Custom model support.
+- [GreenPT](https://greenpt.com/api) - Serves open-weight language models through an OpenAI-compatible API. Inference runs in the EU by default, with a separate US endpoint available.
 - [Groq](https://groq.com/) - Ultra-fast inference on custom LPU hardware. Llama 3.1 70B at $0.59/$0.79 per 1M tokens. Sub-second latency. Focused on speed with throughput up to 500+ tokens/sec.
 - [Anyscale](https://www.anyscale.com/) - Scalable LLM serving built on Ray. Supports fine-tuning and hosting of open models. Enterprise-grade deployment with auto-scaling.
 - [Replicate](https://replicate.com/) - Run open-source models in the cloud with a simple API. Pay per second of compute. Supports Llama, Stable Diffusion, Whisper, and thousands more.
