@@ -159,6 +159,7 @@ Developer tools, frameworks, and SDKs for building LLM-powered applications.
 Tools for evaluating LLM outputs, testing prompts, and monitoring quality.
 
 - [Braintrust](https://www.braintrust.dev/) - End-to-end platform for LLM evaluation, logging, and prompt playground. Side-by-side comparison, scoring, and regression testing.
+- [NeoMundi Runtime Measurement API](https://neomundi.io/) - Inspect submitted model observations and verify their receipts through the public verification endpoint.
 - [Promptfoo](https://www.promptfoo.dev/) - Open-source CLI and library for testing and evaluating LLM outputs. Red-teaming, model comparison, and CI/CD integration.
 - [Humanloop](https://humanloop.com/) - Prompt management and evaluation platform. Version control for prompts, A/B testing, and human feedback collection.
 - [LangSmith](https://smith.langchain.com/) - By LangChain. Debugging, testing, evaluating, and monitoring LLM applications. Trace visualization and dataset management.
