@@ -128,6 +128,7 @@ APIs for generating vector embeddings from text, used in search, RAG, and simila
 
 Tools for managing, routing, and optimizing LLM API calls across multiple providers.
 
+- [AIVault](https://hub.aivessio.com/docs) - Unified API for GPT, Claude and Gemini with streaming and non-streaming requests. The same API key works with OpenAI-compatible clients and Anthropic Messages.
 - [LiteLLM](https://github.com/BerriAI/litellm) - Open-source proxy supporting 100+ LLMs with a unified OpenAI-compatible API. Load balancing, fallbacks, spend tracking, and rate limiting.
 - [Portkey](https://portkey.ai/) - AI gateway with semantic caching, automatic retries, load balancing, and observability. Supports 200+ models. SOC2 compliant.
 - [Helicone](https://www.helicone.ai/) - Open-source LLM observability platform. Request logging, caching, rate limiting, and cost tracking with one-line integration.
